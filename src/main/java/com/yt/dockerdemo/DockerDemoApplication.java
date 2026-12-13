@@ -15,7 +15,7 @@ public class DockerDemoApplication {
 
 	@GetMapping
 	public String test() {
-		return "hello World!";
+		return "OK!";
 	}
 
 }
