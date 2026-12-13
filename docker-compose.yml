@@ -1,0 +1,9 @@
+services:
+  backend:
+    build:
+      network: host
+      context: .
+      dockerfile: Dockerfile
+
+    ports:
+      - '8080:8080'
